@@ -1286,7 +1286,7 @@
       <EarlyFinish>2024-07-01T16:00:00</EarlyFinish>
       <LateStart>2024-06-24T12:00:00</LateStart>
       <LateFinish>2024-06-25T12:00:00</LateFinish>
-      <FreeSlack>1233600</FreeSlack>
+      <FreeSlack>0</FreeSlack>
       <TotalSlack>-21600</TotalSlack>
       <PercentComplete>95</PercentComplete>
       <ActualStart>2024-06-04T08:00:00</ActualStart>
