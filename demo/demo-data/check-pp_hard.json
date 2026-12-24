@@ -1,0 +1,1 @@
+{"key":"pp_hard","name":"Hard constraints","status":"fail","total":1,"page":1,"page_size":1000,"pages":1,"rows":[{"activity_id":"A1440","name":"Build package 44","status":"Not Started","total_float":-29.0,"duration":5.0,"constraint":"Finish On or Before","constraint_date":"2024-09-09","issue":"hard constraint"}]}

@@ -1,0 +1,1 @@
+{"key":"pp_fs_lag","name":"Finish to start links lead / lag","status":"fail","total":2,"page":1,"page_size":1000,"pages":1,"rows":[{"activity_id":"A1340","name":"Build package 34","predecessor":"A1330","rel_type":"FS","lag":10.0,"issue":"lag 10.0d"},{"activity_id":"A1510","name":"Build package 51","predecessor":"A1500","rel_type":"FS","lag":10.0,"issue":"lag 10.0d"}]}
